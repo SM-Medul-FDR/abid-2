@@ -10,20 +10,7 @@
   
 }
 
-/* floating small hearts */
-.intro::before,
-.intro::after {
-  content: "💖 💕 💗 💓 💞";
-  position: absolute;
-  width: 100%;
-  text-align: center;
-  animation: floatHearts 6s linear infinite;
-  font-size: 2rem;
-}
 
-.intro::after {
-  animation-delay: 3s;
-}
 
 @keyframes floatHearts {
   0% {

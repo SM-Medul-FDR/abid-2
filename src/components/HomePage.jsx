@@ -24,10 +24,14 @@ export default function HomePage() {
     }
   }, []);
 
+
+
+
+  
   return (
-    <div className="home">
+    <div className="home ">
       <div className="overlay">
-        <h1>🎂 Welcome to Your Special Day 🎂</h1>
+        <h1>🎂 Welcome to Your Special Day 🎂 <br /> & <br /> Happy Birthday !</h1>
         <p>Click to go to the next page</p>
         <button onClick={() => navigate("/wish")}>Click here</button>
       </div>

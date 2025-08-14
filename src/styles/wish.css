@@ -1,19 +1,19 @@
-
+/* ---------------- Google Fonts ---------------- */
 @import url('https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@400..800&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mozilla+Text:wght@200..700&display=swap');
 
-/* Full page styling */
+/* ---------------- Main page ---------------- */
 .wish {
-  background: linear-gradient(to top, #ffe4e1, #ffb6c1);
-  /* height: 100vh; */
+  background: linear-gradient(to bottom, #73e63d85, #62b3d8de);
   overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
   position: relative;
+  min-height: 100vh;
 }
 
-/* Balloon container */
+/* ---------------- Balloon container ---------------- */
 #balloon-container {
   position: absolute;
   width: 100%;
@@ -21,10 +21,10 @@
   pointer-events: none;
 }
 
-/* Balloons */
+/* ---------------- Balloons ---------------- */
 .balloon {
   position: absolute;
-  bottom: -150px;
+  bottom: -100px; /* নিচ থেকে শুরু */
   width: 35px;
   height: 50px;
   border-radius: 50% 50% 45% 45%;
@@ -49,46 +49,48 @@
 @keyframes floatUp {
   0% {
     transform: translateY(0) rotate(0deg);
-    opacity: 1;
+    opacity: 0;
   }
   50% {
-    transform: translateY(-50vh) rotate(3deg);
+    transform: translateY(-140vh) rotate(3deg);
+    opacity: 0.3;
   }
   100% {
-    transform: translateY(-110vh) rotate(-3deg);
+    transform: translateY(-270vh) rotate(-3deg);
     opacity: 0;
   }
 }
 
-/* Birthday message */
+/* ---------------- Birthday message ---------------- */
 .message {
-  /* z-index: 10; */
   text-align: center;
   background: rgba(255, 255, 255, 0.8);
-  margin-top:20px ;
   padding: 30px;
   border-radius: 20px;
   box-shadow: 0 8px 20px rgba(0,0,0,0.2);
   margin: 10px;
+  /* z-index: 1; */
 }
 
 .message h1 {
   font-size: 3rem;
   color: #ff1493;
   margin-bottom: 10px;
+  font-family: "Baloo Da 2", sans-serif;
 }
 
 .message .p1 {
   font-size: 1.3rem;
   color: #333;
   margin-bottom: 20px;
- font-family: "Baloo Da 2", sans-serif;
+  font-family: "Baloo Da 2", sans-serif;
 }
+
 .message .p2 {
-  font-size: 1.3rem;
+  font-size: 1.2rem;
   color: #333;
   margin-bottom: 20px;
-  font-family: "Libertinus Sans", sans-serif;
+  font-family: "Baloo Da 2", sans-serif;
 }
 
 .message button {
@@ -107,26 +109,22 @@
   background: #ff1493;
 }
 
-/* ----------------- Responsive adjustments ----------------- */
+/* ---------------- Responsive adjustments ---------------- */
 @media (max-width: 768px) {
   .balloon {
     width: 28px;
     height: 40px;
   }
-
   .balloon::after {
     height: 25px;
     bottom: -25px;
   }
-
   .message h1 {
     font-size: 2.2rem;
   }
-
   .message p {
     font-size: 1.1rem;
   }
-
   .message button {
     padding: 8px 18px;
     font-size: 0.9rem;
@@ -138,20 +136,16 @@
     width: 22px;
     height: 32px;
   }
-
   .balloon::after {
     height: 20px;
     bottom: -20px;
   }
-
   .message h1 {
     font-size: 1.8rem;
   }
-
   .message p {
     font-size: 1rem;
   }
-
   .message button {
     padding: 6px 14px;
     font-size: 0.85rem;
